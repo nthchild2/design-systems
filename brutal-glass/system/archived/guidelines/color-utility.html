@@ -1,0 +1,27 @@
+<!-- @dsCard group="Colors" viewport="700x190" name="Utility States" subtitle="Leaf = success · Sun = warning (OXXO) · Cenote = info · Oxblood = stop" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; font-family: var(--font-body); background: var(--ink-950); padding: 28px; }
+  .row { display: flex; gap: 14px; }
+  .sw { flex: 1; }
+  .chip { height: 72px; border-radius: var(--radius-md); border: 1.5px solid var(--ink-1000); display:flex; align-items:flex-end; padding: 8px; }
+  .tag { font-family: var(--font-body); font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+  .name { margin-top: 9px; font-family: var(--font-mono); font-size: 11px; color: var(--ink-200); }
+  .hex { font-family: var(--font-mono); font-size: 10.5px; color: var(--ink-400); }
+  .cap { display:block; margin-bottom: 18px; font-family: var(--font-body); font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-300); }
+</style>
+</head>
+<body>
+  <span class="cap">UTILITY · STATE&nbsp;SEMANTICS</span>
+  <div class="row">
+    <div class="sw"><div class="chip" style="background:var(--leaf-500)"><span class="tag" style="color:var(--ink-950)">VÁLIDO</span></div><div class="name">leaf-500</div><div class="hex">#20D987</div></div>
+    <div class="sw"><div class="chip" style="background:var(--sun-500)"><span class="tag" style="color:var(--ink-950)">OXXO</span></div><div class="name">sun-500</div><div class="hex">#FF9E00</div></div>
+    <div class="sw"><div class="chip" style="background:var(--cenote-500)"><span class="tag" style="color:var(--ink-950)">INFO</span></div><div class="name">cenote-500</div><div class="hex">#00B3C7</div></div>
+    <div class="sw"><div class="chip" style="background:var(--oxblood-500)"><span class="tag" style="color:var(--bone-50)">AGOTADO</span></div><div class="name">oxblood-500</div><div class="hex">#7A1020</div></div>
+  </div>
+</body>
+</html>

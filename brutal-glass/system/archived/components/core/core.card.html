@@ -1,0 +1,104 @@
+<!-- @dsCard group="Components" viewport="700x660" name="Core" subtitle="Button · Badge · Avatar · Input · Card · GlassCard" -->
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<style>
+  body { margin: 0; background: var(--bg-mesh); padding: 32px; font-family: var(--font-body); }
+  .grid { display: grid; gap: 28px; }
+  .sec-label { font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--color-fg-muted); margin-bottom: 14px; }
+  .rowf { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel" data-presets="react">
+  const { Button, Badge, Avatar, Input, Card, GlassCard } = window.BoletifyDesignSystem_c6a0b5;
+
+  function Demo() {
+    return (
+      <div className="grid">
+        <div>
+          <div className="sec-label">Button · variants & sizes</div>
+          <div className="rowf">
+            <Button variant="primary">Comprar boletos</Button>
+            <Button variant="accent">Guardar</Button>
+            <Button variant="secondary">Detalles</Button>
+            <Button variant="ghost">Cancelar</Button>
+            <Button variant="glass">Compartir</Button>
+            <Button variant="danger">Eliminar</Button>
+          </div>
+          <div className="rowf" style={{ marginTop: 12 }}>
+            <Button size="sm">Small</Button>
+            <Button size="md">Medium</Button>
+            <Button size="xl">Comprar boletos</Button>
+            <Button disabled>Disabled</Button>
+          </div>
+        </div>
+
+        <div>
+          <div className="sec-label">Badge · sale state & category</div>
+          <div className="rowf">
+            <Badge variant="signal">En venta</Badge>
+            <Badge variant="rosa">Últimos</Badge>
+            <Badge variant="oxblood">Agotado</Badge>
+            <Badge variant="leaf">Válido</Badge>
+            <Badge variant="sun">OXXO pendiente</Badge>
+            <Badge variant="cenote">Info</Badge>
+            <Badge variant="ink">Indie</Badge>
+          </div>
+        </div>
+
+        <div>
+          <div className="sec-label">Avatar · photo & initials, five sizes</div>
+          <div className="rowf">
+            <Avatar size="xs" initials="DV" />
+            <Avatar size="sm" initials="RM" />
+            <Avatar size="md" initials="LB" />
+            <Avatar size="lg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='112' height='112'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23FF2E88'/%3E%3Cstop offset='1' stop-color='%237A1020'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='112' height='112' fill='url(%23g)'/%3E%3C/svg%3E" alt="Raúl" />
+            <Avatar size="xl" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cdefs%3E%3ClinearGradient id='h' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23C6FF2E'/%3E%3Cstop offset='1' stop-color='%2300B3C7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='160' height='160' fill='url(%23h)'/%3E%3C/svg%3E" alt="Diego" />
+          </div>
+        </div>
+
+        <div className="cols">
+          <div>
+            <div className="sec-label">Input</div>
+            <Input label="Email" type="email" glass placeholder="correo@ejemplo.com" />
+            <div style={{ height: 14 }} />
+            <Input label="Contraseña" type="password" glass error="Email o contraseña incorrectos" />
+          </div>
+          <div>
+            <div className="sec-label">Card · brick surface</div>
+            <Card shadow="brick-md">
+              <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.16em", textTransform: "uppercase", color: "var(--color-fg-muted)" }}>Precio</div>
+              <div className="tnum" style={{ fontFamily: "var(--font-mono)", fontSize: 28, color: "var(--color-primary)", marginTop: 6 }}>$450.00 MXN</div>
+            </Card>
+          </div>
+        </div>
+
+        <div>
+          <div className="sec-label">GlassCard · liquid surface</div>
+          <GlassCard intensity="md">
+            <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.16em", textTransform: "uppercase", color: "var(--color-fg-muted)" }}>Resumen de orden</div>
+            <div style={{ display: "flex", justifyContent: "space-between", marginTop: 12, fontFamily: "var(--font-mono)", fontSize: 14, color: "var(--color-fg)" }}>
+              <span>2 × General</span><span className="tnum">$900.00 MXN</span>
+            </div>
+            <div style={{ display: "flex", justifyContent: "space-between", marginTop: 8, fontFamily: "var(--font-mono)", fontSize: 14, color: "var(--color-fg-muted)" }}>
+              <span>Cargo de servicio</span><span className="tnum">$20.00 MXN</span>
+            </div>
+          </GlassCard>
+        </div>
+      </div>
+    );
+  }
+
+  ReactDOM.createRoot(document.getElementById("root")).render(<Demo />);
+</script>
+</body>
+</html>

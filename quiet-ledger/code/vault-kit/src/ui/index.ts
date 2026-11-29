@@ -1,0 +1,21 @@
+// vault-kit/ui: everything a page is built from. The styles are separate: import "vault-kit/tokens.css" and then "vault-kit/ui.css" once, before the app's own styles.
+export { Icon, type IconName } from './icons.tsx';
+export { Badge, Segmented, Delta, RangeBar, PageHead, ToolsContext } from './components.tsx';
+export { Shell, ThemeButton, SearchField, useTheme, type Brand, type NavGroup, type NavItem, type Theme } from './Shell.tsx';
+export { StatTile, PERIODS, type Period, type Look, type TileRange } from './StatTile.tsx';
+export { DataBrowser } from './DataBrowser.tsx';
+export { MiniChart, TraceChart, readings, type MiniPoint } from './charts/readings.tsx';
+export { Lanes, type LaneSpan, type LaneEvent, type SpanRows, type LanePeriod } from './charts/Lanes.tsx';
+export { PeriodBars, type BarSeries, type BarPeriod } from './charts/PeriodBars.tsx';
+export { YearGrid } from './charts/YearGrid.tsx';
+export { RankList, type RankRow } from './RankList.tsx';
+export { HeatMap, HeatKey, heatPos, type HeatMapProps, type GeoLine, type GeoPoint, type MapMark, type MapSpot } from './map/HeatMap.tsx';
+export { PathMap, type PathMapProps, type MapPath, type MapPoint, type PathMark } from './map/PathMap.tsx';
+export { useStreets, StreetsButton, MapCredit, tileLayer, localTiles, type TileUrl } from './map/streets.tsx';
+export { mercX, mercY, latOf, lngOf, metresPerPixel, fitBox, boxOf, niceLength, lengthText, WORLD_M, type GeoBox, type MapView } from './map/geo.ts';
+export { timeTicks } from './charts/axis.ts';
+export { useWidth } from './charts/useWidth.ts';
+export { DAY, t, iso, fmtDate, fmtMonth, fmtShort, fmtNum, fmtCompact, ago, SLOTS } from './lib/format.ts';
+export { useRoute, go, href, type Route } from './lib/router.ts';
+export { toPoints, rolling, segments, nearest, mean, medianGap, type Pt, type Measure, type Series, type DailyRow, type PointRow } from './lib/series.ts';
+export { get, useApi } from './lib/api.ts';

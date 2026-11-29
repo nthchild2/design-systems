@@ -1,0 +1,30 @@
+<!-- @dsCard group="Spacing" viewport="700x210" name="Spacing Scale · 4px base" subtitle="A 4px grid from 0 to 96px. Layout breathing room." -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; font-family: var(--font-body); background: var(--ink-950); padding: 28px 30px; }
+  .cap { display:block; margin-bottom: 22px; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-300); }
+  .row { display:flex; align-items:flex-end; gap: 16px; }
+  .col { text-align:center; }
+  .bar { background: var(--signal-500); width: 100%; border-radius: 2px 2px 0 0; }
+  .n { margin-top: 8px; font-family: var(--font-mono); font-size: 11px; color: var(--ink-200); }
+  .px { font-family: var(--font-mono); font-size: 10px; color: var(--ink-400); }
+</style>
+</head>
+<body>
+  <span class="cap">SPACING · 4PX&nbsp;GRID</span>
+  <div class="row">
+    <div class="col" style="width:30px"><div class="bar" style="height:8px"></div><div class="n">2</div><div class="px">8</div></div>
+    <div class="col" style="width:30px"><div class="bar" style="height:16px"></div><div class="n">4</div><div class="px">16</div></div>
+    <div class="col" style="width:38px"><div class="bar" style="height:24px"></div><div class="n">6</div><div class="px">24</div></div>
+    <div class="col" style="width:46px"><div class="bar" style="height:32px"></div><div class="n">8</div><div class="px">32</div></div>
+    <div class="col" style="width:54px"><div class="bar" style="height:48px"></div><div class="n">12</div><div class="px">48</div></div>
+    <div class="col" style="width:64px"><div class="bar" style="height:64px"></div><div class="n">16</div><div class="px">64</div></div>
+    <div class="col" style="width:80px"><div class="bar" style="height:80px"></div><div class="n">20</div><div class="px">80</div></div>
+    <div class="col" style="width:96px"><div class="bar" style="height:96px"></div><div class="n">24</div><div class="px">96</div></div>
+  </div>
+</body>
+</html>

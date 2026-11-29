@@ -1,0 +1,51 @@
+/* ------------------------------------------------------------------ *
+ *  Boletify · Base — minimal element defaults                          *
+ *  Consumers get sensible page defaults from the tokens. Keep this     *
+ *  light; it is not a reset framework.                                 *
+ * ------------------------------------------------------------------ */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-bg);
+  color: var(--color-fg);
+  color-scheme: light;
+  -webkit-text-size-adjust: 100%;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-body-md-size);
+  line-height: var(--text-body-md-line);
+  background-color: var(--color-bg);
+  color: var(--color-fg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: background-color var(--motion-base) var(--ease-base),
+              color var(--motion-base) var(--ease-base);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Signal-lime selection — a brand moment. */
+::selection {
+  background: var(--signal-500);
+  color: var(--ink-950);
+}
+
+/* Tabular numerals helper — apply to any numeric run. */
+.tnum {
+  font-feature-settings: var(--font-feature-tnum);
+  font-variant-numeric: tabular-nums;
+}

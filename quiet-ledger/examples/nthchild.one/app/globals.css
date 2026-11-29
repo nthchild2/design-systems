@@ -1,0 +1,13 @@
+/* Tailwind, for the post building blocks in src/components/MdxComponents.tsx.
+   Loaded before vault-kit so the kit's base styles win over Tailwind's reset; the site's own styles are in site.css. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* a plain card inside a post, drawn like the kit's surfaces */
+  .card {
+    background: var(--card-solid);
+    box-shadow: var(--elev);
+  }
+}

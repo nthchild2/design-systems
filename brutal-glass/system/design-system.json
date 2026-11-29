@@ -1,0 +1,59 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "icons": {
+      "files": {},
+      "name": "icons",
+      "order": []
+    },
+    "notes": {
+      "files": {},
+      "name": "notes",
+      "order": []
+    },
+    "scraps": {
+      "files": {},
+      "name": "scraps",
+      "order": []
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-11-05T04:04:53.546Z",
+    "v": 1
+  },
+  "docs": {
+    "readme": "project/README.md",
+    "sections": [
+      "project/docs/components/brand/brand.prompt.md",
+      "project/ui_kits/buyer-web/README.md",
+      "project/ui_kits/marketing-web/README.md",
+      "project/ui_kits/organiser-web/README.md"
+    ]
+  },
+  "groups": [
+    "icons",
+    "scraps",
+    "notes"
+  ],
+  "layout": "files",
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18"
+    },
+    {
+      "name": "react-dom",
+      "version": "18"
+    }
+  ],
+  "namespace": "BoletifyDesignSystem_c6a0b5",
+  "sections": {},
+  "title": "Boletify Design System",
+  "lastChange": {
+    "by": "Carlos",
+    "at": "2026-11-05T04:20:00Z",
+    "via": "Claude (chat)",
+    "note": "Finished setting up: tokens.json, per-component folders, bundle, cover"
+  }
+}

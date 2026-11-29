@@ -1,0 +1,42 @@
+<!-- @dsCard group="Colors" viewport="700x230" name="Semantic Surfaces · Light + Dark" subtitle="The tokens flip with theme. Light = organiser · Dark = buyer." -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; font-family: var(--font-body); background: var(--ink-800); padding: 22px; display:flex; gap: 18px; }
+  .pane { flex: 1; border-radius: var(--radius-lg); overflow: hidden; border: 1.5px solid var(--ink-1000); }
+  .pane .head { padding: 10px 14px; font-size: 10px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+  .body { padding: 16px; }
+  .card { border-radius: var(--radius-md); padding: 12px 14px; margin-bottom: 10px; }
+  .t1 { font-weight: 700; font-size: 14px; }
+  .t2 { font-size: 12px; margin-top: 3px; }
+  .cta { display:inline-block; white-space:nowrap; margin-top: 4px; padding: 7px 14px; border-radius: var(--radius-md); border: 1.5px solid #000; font-size: 11px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+  <!-- LIGHT -->
+  <div class="pane" style="background: var(--color-bg);">
+    <div class="head" style="background: var(--color-surface); color: var(--color-fg-muted); border-bottom: 1px solid var(--color-border);">LIGHT · ORGANIZADOR</div>
+    <div class="body">
+      <div class="card" style="background: var(--color-surface); border: 1px solid var(--color-border); box-shadow: var(--shadow-brick-sm);">
+        <div class="t1" style="color: var(--color-fg);">Panel surface</div>
+        <div class="t2" style="color: var(--color-fg-muted);">muted secondary text</div>
+      </div>
+      <span class="cta" style="background: var(--color-primary); color: var(--color-primary-fg); box-shadow: var(--shadow-brick-sm);">Crear evento</span>
+    </div>
+  </div>
+  <!-- DARK -->
+  <div class="dark pane" style="background: var(--color-bg);">
+    <div class="head" style="background: var(--color-surface); color: var(--color-fg-muted); border-bottom: 1px solid var(--color-border);">DARK · BUYER</div>
+    <div class="body">
+      <div class="card" style="background: var(--color-surface); border: 1px solid var(--color-border); box-shadow: var(--shadow-brick-sm);">
+        <div class="t1" style="color: var(--color-fg);">Panel surface</div>
+        <div class="t2" style="color: var(--color-fg-muted);">muted secondary text</div>
+      </div>
+      <span class="cta" style="background: var(--color-primary); color: var(--color-primary-fg); box-shadow: var(--shadow-brick-sm);">Comprar boletos</span>
+    </div>
+  </div>
+</body>
+</html>

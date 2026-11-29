@@ -1,0 +1,15 @@
+/* ------------------------------------------------------------------ *
+ *  Boletify · Fonts — "Ánima Nocturna"                                *
+ *                                                                      *
+ *  Three open-source (OFL) families, loaded from Google Fonts:         *
+ *    · Bricolage Grotesque — display (opsz + wght variable)            *
+ *    · Inter               — body / UI                                 *
+ *    · JetBrains Mono      — numeric / tabular (prices, dates, IDs)    *
+ *                                                                      *
+ *  The product self-hosts these in production; here they are pulled    *
+ *  from the Google Fonts CDN so the design system is portable with     *
+ *  no binary payload. Swap to self-hosted @font-face if you need       *
+ *  offline rendering — the family names are identical.                 *
+ * ------------------------------------------------------------------ */
+
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Inter:wght@300..900&family=JetBrains+Mono:wght@300..800&display=swap');

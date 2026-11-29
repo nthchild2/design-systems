@@ -1,0 +1,46 @@
+/* ------------------------------------------------------------------ *
+ *  Boletify · Spacing & Radii                                          *
+ *                                                                      *
+ *  Spacing: a 4px base grid (0–96px). Layout breathing room.          *
+ *                                                                      *
+ *  Radii encode register (design-principles §6):                      *
+ *    Sharp (0, 2, 4)   = BRUTAL  — marquees, brand bands, tags, chips  *
+ *    Mid   (8, 14)     = UTILITY — inputs, buttons, standard cards     *
+ *    Soft  (22, 28, 40)= GLASS   — tickets, glass panels, sheets       *
+ *  Never mix registers in one element unless it is a signature        *
+ *  moment (the ticket: glass body + brick-shadow chassis).            *
+ * ------------------------------------------------------------------ */
+
+:root {
+  /* ---- Spacing scale (4px base) --------------------------------- */
+  --space-0:  0;
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* Page gutters (mobile / desktop) */
+  --gutter:    20px;
+  --gutter-lg: 48px;
+  /* Max content width */
+  --container-max: 1440px;
+
+  /* ---- Radii ---------------------------------------------------- */
+  --radius-0:    0;       /* brutal — marquees, bands, tables */
+  --radius-xs:   2px;     /* brutal — overline tags */
+  --radius-sm:   4px;     /* brutal/utility — small chips */
+  --radius-md:   8px;     /* utility — inputs, small buttons */
+  --radius-lg:   14px;    /* utility — standard cards, modals */
+  --radius-xl:   22px;    /* glass — tickets, glass panels, sheets */
+  --radius-2xl:  28px;    /* glass — hero glass cards */
+  --radius-3xl:  40px;    /* glass — full-bleed hero overlays */
+  --radius-full: 9999px;  /* avatars, status pills */
+}

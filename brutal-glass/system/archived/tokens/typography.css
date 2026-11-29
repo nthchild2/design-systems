@@ -1,0 +1,67 @@
+/* ------------------------------------------------------------------ *
+ *  Boletify · Typography — "Type is a graphic asset, not a label"      *
+ *                                                                      *
+ *  Three families:                                                     *
+ *    --font-display  Bricolage Grotesque  → 40px+ headers, hero, marquee
+ *    --font-body     Inter                → all body, UI, forms         *
+ *    --font-mono     JetBrains Mono        → prices, dates, IDs (tnum)  *
+ *                                                                      *
+ *  Rules (design-principles §4.3):                                     *
+ *   · No display below 40px — use a heading- token instead.            *
+ *   · Display is ALWAYS Bricolage, never Inter.                        *
+ *   · Numbers in the wild are monospaced + tabular.                    *
+ *   · Overline is a signature: 11px, +16% tracking, UPPERCASE,         *
+ *     middle-dot (·) separators.                                       *
+ *                                                                      *
+ *  Each scale token is exposed three ways so you can wire it however   *
+ *  you like:  --text-<token>-size / -line / -weight / -tracking.       *
+ * ------------------------------------------------------------------ */
+
+:root {
+  /* ---- Families ------------------------------------------------- */
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body:    "Inter", system-ui, sans-serif;
+  --font-mono:    "JetBrains Mono", ui-monospace, monospace;
+
+  /* ---- Weights -------------------------------------------------- */
+  --weight-light:    300;
+  --weight-regular:  400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+  --weight-heavy:    850;
+  --weight-black:    900;
+
+  /* ---- Tabular numerals (apply to any mono context) ------------- */
+  --font-feature-tnum: "tnum", "ss01";
+
+  /* =============================================================== *
+   *  TYPE SCALE — size / line-height / weight / tracking            *
+   * =============================================================== */
+
+  /* Display — Bricolage. Weight + tracking used as illustration.    */
+  --text-display-2xl-size: 128px; --text-display-2xl-line: 112px; --text-display-2xl-weight: 900; --text-display-2xl-tracking: -0.04em;
+  --text-display-xl-size:   96px; --text-display-xl-line:   88px; --text-display-xl-weight: 900; --text-display-xl-tracking: -0.035em;
+  --text-display-lg-size:   72px; --text-display-lg-line:   68px; --text-display-lg-weight: 850; --text-display-lg-tracking: -0.03em;
+  --text-display-md-size:   56px; --text-display-md-line:   56px; --text-display-md-weight: 800; --text-display-md-tracking: -0.025em;
+  --text-display-sm-size:   40px; --text-display-sm-line:   44px; --text-display-sm-weight: 800; --text-display-sm-tracking: -0.02em;
+
+  /* Headings — Bricolage or Inter (subheads) */
+  --text-heading-lg-size: 32px; --text-heading-lg-line: 36px; --text-heading-lg-weight: 700; --text-heading-lg-tracking: -0.015em;
+  --text-heading-md-size: 24px; --text-heading-md-line: 30px; --text-heading-md-weight: 700; --text-heading-md-tracking: -0.01em;
+  --text-heading-sm-size: 18px; --text-heading-sm-line: 24px; --text-heading-sm-weight: 600; --text-heading-sm-tracking: -0.005em;
+
+  /* Body — Inter */
+  --text-body-lg-size: 18px; --text-body-lg-line: 28px; --text-body-lg-weight: 400; --text-body-lg-tracking: 0;
+  --text-body-md-size: 16px; --text-body-md-line: 24px; --text-body-md-weight: 400; --text-body-md-tracking: 0;
+  --text-body-sm-size: 14px; --text-body-sm-line: 22px; --text-body-sm-weight: 400; --text-body-sm-tracking: 0;
+
+  /* Labels & fine print — Inter, tracked */
+  --text-label-size:    13px; --text-label-line:    16px; --text-label-weight:    600; --text-label-tracking:    0.04em;
+  --text-caption-size:  12px; --text-caption-line:  16px; --text-caption-weight:  400; --text-caption-tracking:  0.02em;
+  --text-overline-size: 11px; --text-overline-line: 16px; --text-overline-weight: 700; --text-overline-tracking: 0.16em;
+
+  /* Mono — JetBrains, tabular */
+  --text-mono-md-size: 14px; --text-mono-md-line: 20px; --text-mono-md-weight: 500;
+  --text-mono-sm-size: 12px; --text-mono-sm-line: 16px; --text-mono-sm-weight: 500;
+}
